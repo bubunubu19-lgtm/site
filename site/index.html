@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bazele de date și SGBD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">DB<span>Learn</span></a>
+      <nav class="nav">
+        <a href="index.html">Acasă</a>
+        <a href="lectii.html">Lecții</a>
+        <a href="relatii.html">Relații</a>
+        <a href="quiz.html">Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Informatică • clasa a XII-a</p>
+          <h1>Bazele de date și rolul unui SGBD</h1>
+          <p class="lead">
+            Un site educațional clar și atractiv despre <strong>bază de date</strong>,
+            <strong>tabel</strong>, <strong>câmp</strong>, <strong>cheie primară</strong>,
+            <strong>cheie externă</strong>, <strong>relații între tabele</strong> și
+            <strong>SGBD</strong>.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="lectii.html">Începe lecțiile</a>
+            <a class="btn btn-secondary" href="quiz.html">Testează-te</a>
+          </div>
+        </div>
+        <div class="card visual-card floaty">
+          <div class="db-window">
+            <div class="window-top">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="mini-grid">
+              <div class="mini-table">
+                <div class="mini-title">Elevi</div>
+                <div class="mini-head"><span>Cod_elev</span><span>Nume</span><span>Cod_clasa</span></div>
+                <div class="mini-row pk"><span>e001</span><span>Sabina</span><span>c01</span></div>
+                <div class="mini-row"><span>e002</span><span>Andreea</span><span>c01</span></div>
+              </div>
+              <div class="mini-table">
+                <div class="mini-title">Clase</div>
+                <div class="mini-head"><span>Cod_clasa</span><span>Denumire</span></div>
+                <div class="mini-row pk"><span>c01</span><span>XII R</span></div>
+                <div class="mini-row"><span>c02</span><span>XII U</span></div>
+              </div>
+            </div>
+            <svg viewBox="0 0 400 130" class="relation-svg" aria-hidden="true">
+              <defs>
+                <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+                  <path d="M 0 0 L 10 5 L 0 10 z"></path>
+                </marker>
+              </defs>
+              <path d="M 160 60 C 220 60, 220 60, 275 60" marker-end="url(#arrow)"></path>
+              <text x="185" y="45">1 : M</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container grid-3 reveal">
+      <article class="card info-card">
+        <h2>Bază de date</h2>
+        <p>O colecție organizată de date, păstrate astfel încât să poată fi găsite, actualizate și folosite ușor.</p>
+      </article>
+      <article class="card info-card">
+        <h2>Tabel și câmp</h2>
+        <p>În bazele relaționale, datele sunt organizate în tabele. Coloanele sunt câmpuri, iar rândurile sunt înregistrări.</p>
+      </article>
+      <article class="card info-card">
+        <h2>SGBD</h2>
+        <p>Programul care creează, administrează, protejează și interoghează baza de date.</p>
+      </article>
+    </section>
+
+    <section class="container split reveal">
+      <div class="card lesson-preview">
+        <h2>Ce vei învăța</h2>
+        <ul class="check-list">
+          <li>cum este structurată o bază de date;</li>
+          <li>care este diferența dintre tabel, câmp și înregistrare;</li>
+          <li>cum funcționează cheile primare și externe;</li>
+          <li>ce înseamnă relațiile 1:1, 1:M și M:M;</li>
+          <li>de ce un SGBD este important în administrarea datelor.</li>
+        </ul>
+      </div>
+      <div class="card spotlight">
+        <h2>Exemplu vizual</h2>
+        <div class="schema-box">
+          <div class="schema-table pulse">
+            <strong>Elevi</strong>
+            <span><mark>Cod_elev</mark> = cheie primară</span>
+            <span>Cod_clasa = cheie externă</span>
+          </div>
+          <div class="schema-link">legătură</div>
+          <div class="schema-table pulse delay">
+            <strong>Clase</strong>
+            <span><mark>Cod_clasa</mark> = cheie primară</span>
+            <span>Denumire_clasa</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>Proiect educațional despre bazele de date și SGBD.</p>
+      <p><a href="lectii.html">Lecții</a> • <a href="relatii.html">Relații</a> • <a href="quiz.html">Quiz</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

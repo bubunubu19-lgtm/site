@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lecții - Bazele de date și SGBD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">DB<span>Learn</span></a>
+      <nav class="nav">
+        <a href="index.html">Acasă</a>
+        <a href="lectii.html" class="active">Lecții</a>
+        <a href="relatii.html">Relații</a>
+        <a href="quiz.html">Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-spacing">
+    <section class="page-hero reveal">
+      <p class="eyebrow">Lecții separate</p>
+      <h1>Noțiunile esențiale</h1>
+      <p class="lead">Fiecare concept important este explicat simplu, cu exemple și evidențieri animate pentru termenii-cheie.</p>
+    </section>
+
+    <section class="lesson-grid">
+      <article class="card lesson-card reveal">
+        <h2>Bază de date</h2>
+        <p>O <span class="term">bază de date</span> este o colecție organizată de date. În manual, datele sunt prezentate ca informații care trebuie păstrate, căutate și prelucrate eficient. În practică, o bază de date poate conține informații despre elevi, note, produse sau cărți.</p>
+        <div class="example-box">
+          <strong>Exemplu:</strong>
+          <p>Baza de date <em>Liceu</em> poate conține tabele precum <em>Elevi</em>, <em>Clase</em> și <em>Profesori</em>.</p>
+        </div>
+      </article>
+
+      <article class="card lesson-card reveal">
+        <h2>Tabel</h2>
+        <p>Într-o bază de date relațională, informațiile sunt păstrate în <span class="term">tabele</span>. Manualul precizează că entitățile unei baze de date relaționale sunt tabelele în care se păstrează înregistrări de date.</p>
+        <div class="table-demo">
+          <div class="row head"><span>Cod_elev</span><span>Nume</span><span>Gen</span></div>
+          <div class="row"><span>e001</span><span>Sabina</span><span>F</span></div>
+          <div class="row"><span>e002</span><span>Andreea</span><span>F</span></div>
+          <div class="row"><span>e006</span><span>Dumitru</span><span>M</span></div>
+        </div>
+      </article>
+
+      <article class="card lesson-card reveal">
+        <h2>Câmp</h2>
+        <p>Un <span class="term">câmp</span> este o coloană din tabel. Numele câmpului trebuie să fie unic în tabel, iar tipul câmpului arată ce fel de valori poate conține: numeric, șir de caractere, dată calendaristică, logic, imagine.</p>
+        <div class="badge-row">
+          <span class="badge">Text</span>
+          <span class="badge">Numeric</span>
+          <span class="badge">Dată</span>
+          <span class="badge">Logic</span>
+          <span class="badge">Imagine</span>
+        </div>
+      </article>
+
+      <article class="card lesson-card reveal">
+        <h2>Cheie primară</h2>
+        <p><span class="term">Cheia primară</span> este câmpul ale cărui valori identifică fiecare înregistrare din tabel. Valorile ei nu trebuie să fie nule și nu trebuie să se repete.</p>
+        <div class="example-box">
+          <strong>Exemplu:</strong>
+          <p>În tabelul <em>Elevi</em>, câmpul <code>Cod_elev</code> poate fi cheia primară.</p>
+        </div>
+      </article>
+
+      <article class="card lesson-card reveal">
+        <h2>Cheie externă</h2>
+        <p><span class="term">Cheia externă</span> este un câmp al unui tabel care este definit drept cheie primară în alt tabel. Ea ajută la legarea tabelelor.</p>
+        <div class="example-box">
+          <strong>Exemplu:</strong>
+          <p>În tabelul <em>Elevi</em>, câmpul <code>Cod_clasa</code> este cheie externă dacă în tabelul <em>Clase</em> el este cheie primară.</p>
+        </div>
+      </article>
+
+      <article class="card lesson-card reveal">
+        <h2>Rolul unui SGBD</h2>
+        <p>Un <span class="term">SGBD</span> este un ansamblu de programe care permite construirea bazei de date, introducerea și actualizarea datelor, controlul accesului, executarea interogărilor, crearea rapoartelor și protejarea datelor.</p>
+        <div class="feature-list">
+          <span>definire</span>
+          <span>actualizare</span>
+          <span>interogare</span>
+          <span>rapoarte</span>
+          <span>securitate</span>
+          <span>copii de siguranță</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>Continuă cu partea despre relații între tabele.</p>
+      <p><a href="relatii.html">Vezi relațiile</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

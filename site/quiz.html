@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz - Bazele de date și SGBD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">DB<span>Learn</span></a>
+      <nav class="nav">
+        <a href="index.html">Acasă</a>
+        <a href="lectii.html">Lecții</a>
+        <a href="relatii.html">Relații</a>
+        <a href="quiz.html" class="active">Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-spacing">
+    <section class="page-hero reveal">
+      <p class="eyebrow">Mini-test</p>
+      <h1>Verifică ce ai învățat</h1>
+      <p class="lead">Răspunde la întrebări și vezi scorul final.</p>
+    </section>
+
+    <section class="card quiz-card reveal">
+      <form id="quizForm">
+        <div class="quiz-item">
+          <h2>1. Ce este o cheie primară?</h2>
+          <label><input type="radio" name="q1" value="0"> Un câmp care poate avea valori repetate</label>
+          <label><input type="radio" name="q1" value="1"> Un câmp care identifică unic fiecare înregistrare</label>
+          <label><input type="radio" name="q1" value="0"> Un câmp folosit doar pentru imagini</label>
+        </div>
+
+        <div class="quiz-item">
+          <h2>2. Ce este o cheie externă?</h2>
+          <label><input type="radio" name="q2" value="1"> Un câmp care este cheie primară în alt tabel</label>
+          <label><input type="radio" name="q2" value="0"> Numele bazei de date</label>
+          <label><input type="radio" name="q2" value="0"> Ultimul câmp dintr-un tabel</label>
+        </div>
+
+        <div class="quiz-item">
+          <h2>3. Ce face un SGBD?</h2>
+          <label><input type="radio" name="q3" value="0"> Doar desenează tabele</label>
+          <label><input type="radio" name="q3" value="1"> Creează, actualizează, interoghează și protejează datele</label>
+          <label><input type="radio" name="q3" value="0"> Transformă orice fișier în imagine</label>
+        </div>
+
+        <div class="quiz-item">
+          <h2>4. Relația dintre Clase și Elevi este de tip:</h2>
+          <label><input type="radio" name="q4" value="1"> 1 : M</label>
+          <label><input type="radio" name="q4" value="0"> 1 : 1</label>
+          <label><input type="radio" name="q4" value="0"> M : M</label>
+        </div>
+
+        <div class="quiz-item">
+          <h2>5. Într-un tabel, coloanele se numesc:</h2>
+          <label><input type="radio" name="q5" value="0"> rapoarte</label>
+          <label><input type="radio" name="q5" value="1"> câmpuri</label>
+          <label><input type="radio" name="q5" value="0"> ferestre</label>
+        </div>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Vezi scorul</button>
+          <button type="button" id="resetQuiz" class="btn btn-secondary">Resetează</button>
+        </div>
+      </form>
+
+      <div id="quizResult" class="quiz-result hidden"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>Felicitări pentru parcurgerea lecției.</p>
+      <p><a href="index.html">Înapoi la început</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

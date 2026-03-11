@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Relații între tabele</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">DB<span>Learn</span></a>
+      <nav class="nav">
+        <a href="index.html">Acasă</a>
+        <a href="lectii.html">Lecții</a>
+        <a href="relatii.html" class="active">Relații</a>
+        <a href="quiz.html">Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-spacing">
+    <section class="page-hero reveal">
+      <p class="eyebrow">Legături între tabele</p>
+      <h1>Relații 1:1, 1:M și M:M</h1>
+      <p class="lead">Manualul arată că tabelele unei baze de date relaționale se află de regulă în legătură unele cu altele.</p>
+    </section>
+
+    <section class="relation-grid">
+      <article class="card relation-card reveal">
+        <h2>1 : 1</h2>
+        <p>Fiecărei înregistrări dintr-un tabel îi corespunde cel mult o înregistrare din celălalt tabel și invers.</p>
+        <div class="relation-visual relation-11">
+          <div class="node">Elevi</div>
+          <div class="connector">1 ↔ 1</div>
+          <div class="node">Adrese_elevi</div>
+        </div>
+        <p class="small-note">Exemplu din manual: <em>Elevi</em> și <em>Adrese_elevi</em>.</p>
+      </article>
+
+      <article class="card relation-card reveal">
+        <h2>1 : M</h2>
+        <p>O înregistrare din primul tabel poate corespunde mai multor înregistrări din al doilea, dar nu și invers.</p>
+        <div class="relation-visual relation-1m">
+          <div class="node">Clase</div>
+          <div class="connector">1 → M</div>
+          <div class="node stack">
+            <span>Elev 1</span>
+            <span>Elev 2</span>
+            <span>Elev 3</span>
+          </div>
+        </div>
+        <p class="small-note">Exemplu: o clasă poate avea mai mulți elevi.</p>
+      </article>
+
+      <article class="card relation-card reveal">
+        <h2>M : M</h2>
+        <p>Mai multe înregistrări din primul tabel pot fi asociate cu mai multe înregistrări din al doilea tabel.</p>
+        <div class="relation-visual relation-mm">
+          <div class="node stack"><span>Carte A</span><span>Carte B</span></div>
+          <div class="connector">M ↔ M</div>
+          <div class="node stack"><span>Autor 1</span><span>Autor 2</span></div>
+        </div>
+        <p class="small-note">Exemplu: cărți și autori.</p>
+      </article>
+    </section>
+
+    <section class="card reveal">
+      <h2>Mică schemă logică</h2>
+      <div class="er-diagram">
+        <div class="entity">
+          <h3>Clase</h3>
+          <p><mark>Cod_clasa</mark></p>
+          <p>Denumire</p>
+        </div>
+        <div class="entity large">
+          <h3>Elevi</h3>
+          <p><mark>Cod_elev</mark></p>
+          <p>Nume</p>
+          <p>Cod_clasa</p>
+        </div>
+        <svg viewBox="0 0 700 180" class="er-svg" aria-hidden="true">
+          <path d="M 230 90 C 300 90, 320 90, 390 90"></path>
+          <text x="292" y="70">1 : M</text>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>După relații, încearcă mini-testul.</p>
+      <p><a href="quiz.html">Deschide quiz-ul</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
